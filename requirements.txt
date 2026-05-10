@@ -1,0 +1,7 @@
+torch>=2.8.0
+torchaudio>=2.8.0
+transformers>=4.40.0
+pydub>=0.25.1
+openai-whisper>=20231117
+numpy
+omnivoice>=0.1.1
